@@ -1,8 +1,19 @@
-Konfigurera IP på router, 172.16.0.1 255.255.0.0  
-Konfigurera IP på Switch:  
+[Server](#server)  
+Router: 172.16.0.1 255.255.0.0
+Switch:
 * enable
 * configure terminal
 * inteface vlan 1
 * ip address 172.16.0.2 255.255.0.0
 * no shutdown
 * end
+
+DHCP
+* IP 172.16.0.3
+* 172.16.0.21, 255.255.0.0, 8.8.8.8
+
+Wifi: ViktorsVinklarUmea, 9GbE7BtzEL48h
+
+<a id="server"/>
+AD: 172.16.0.11
+Webserver: 172.16.0.12, `sudo apt install apache2 openssh-sftp-server`  
