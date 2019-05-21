@@ -15,5 +15,5 @@ DHCP
 Wifi: ViktorsVinklarUmea, 9GbE7BtzEL48h
 
 <a id="server"/>
-AD: 172.16.0.11
-Webserver: 172.16.0.12, `sudo apt install apache2 openssh-sftp-server`  
+AD: 172.16.0.11  
+Webserver: 172.16.0.12, sudo apt install apache2 openssh-sftp-server
