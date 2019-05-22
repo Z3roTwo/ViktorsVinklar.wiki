@@ -16,5 +16,10 @@ Wifi: ViktorsVinklarUmea, 9GbE7BtzEL48h
 
 <a id="server"/>
 AD: 172.16.0.11
-
+* Roller & Funktioner
+* Rollbaserad
+* AD Domain Services
+* Ny skog : Viktors.Vinklar
+* Stäng av DNS, lösen Admin123
+* NetBIOS ViktorsV
 Webserver: 172.16.0.12, sudo apt install apache2 openssh-sftp-server
