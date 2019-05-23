@@ -32,5 +32,8 @@ AD: 172.16.0.11
 * Pwr Shell sconfig
 * Fjärrskrivbord (1)
 * Nätverk (1, s)
+* hantera, användare och datorer, höger-click "Nytt, Organisationsehnet" umea
+* "Nytt, Grupp" Chef, Arkitekter etc.
+* "Nytt, Användare", "lägg till i grupp"
 
 Webserver: 172.16.0.12, sudo apt install apache2 openssh-sftp-server
