@@ -1,4 +1,11 @@
-[Server](#server)  
+### Genvägar  
+[Nätverk](#network)
+
+[Server](#server)
+***  
+<a id="network"/>
+
+### Nätverk  
 Router: 172.16.0.1 255.255.0.0
 Switch:
 * enable
@@ -12,8 +19,9 @@ DHCP
 * IP 172.16.0.3
 * 172.16.0.21, 255.255.0.0, 8.8.8.8
 
-Wifi: ViktorsVinklarUmea, 9GbE7BtzEL48h
-
+Wifi: ViktorsVinklarUmea, 9GbE7BtzEL48h  
+<a id="server"/>
+### Servrar  
 AD: 172.16.0.11
 * Roller & Funktioner
 * Rollbaserad
