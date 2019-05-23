@@ -14,7 +14,6 @@ DHCP
 
 Wifi: ViktorsVinklarUmea, 9GbE7BtzEL48h
 
-<a id="server"/>
 AD: 172.16.0.11
 * Roller & Funktioner
 * Rollbaserad
