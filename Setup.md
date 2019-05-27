@@ -6,7 +6,7 @@
 <a id="network"/>
 
 ### Nätverk  
-Router: 172.16.0.1 255.255.0.0
+Router: 172.16.0.1 255.255.0.0  
 Switch:
 * enable
 * configure terminal
