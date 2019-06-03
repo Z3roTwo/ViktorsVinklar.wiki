@@ -6,7 +6,7 @@
 <a id="network"/>
 
 ### Nätverk  
-Router: 172.16.0.1 255.255.0.0  
+Router: 172.16.0.1 255.255.0.0 (Vi använder ett klass B nät eftersom vi förväntar oss att företaget växer ordentligt).  
 Switch:
 * enable
 * configure terminal
@@ -30,10 +30,11 @@ AD: 172.16.0.11
 * Stäng av DNS, lösen Admin123
 * NetBIOS ViktorsV
 * Pwr Shell sconfig
-* Fjärrskrivbord (1)
-* Nätverk (1, s)
-* hantera, användare och datorer, höger-click "Nytt, Organisationsehnet" umea
-* "Nytt, Grupp" Chef, Arkitekter etc.
+* Fjärrskrivbord, välj 1
+* Nätverk, välj 1 och sedan s
+* Hantera, användare och datorer, höger-click "Nytt, Organisationsehnet" umea
+* "Nytt, Grupp" Chef, Arkitekter etc. och ställ in respektive rättigheter/inställningar
 * "Nytt, Användare", "lägg till i grupp"
 
-Webserver: 172.16.0.12, sudo apt install apache2 openssh-sftp-server
+Webserver: 172.16.0.12  
+`sudo apt install apache2 openssh-sftp-server` (installerar de nödvändiga programmen för att sätta upp en webbserver och ger möjlighet att kontrollera servern på avstånd).
